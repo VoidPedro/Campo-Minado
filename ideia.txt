@@ -1,0 +1,14 @@
+tabuleiro (oculto e visivel)
+
+logica de:
+    -bombas
+    -contar bombas
+    -revelar 
+    -verificar
+
+#erros
+    o nmro adicionado no addBomb quebra o tabuleiro (numero errado nas bordas)
+
+#todo 
+    mostrar nmro de linha e coluna 
+    trocar *(*(tab_ocu + i) + j) por tab_ocu[i][j]
